@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR3l0061/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR3l0061/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 默記一卷
+  identifiers:
+    krp: KR3l0061
+  tags:
+    tls-dates: dat04500
+    kr-categories: KR3l
+  source:
+    repository: tls-texts
+    path: data/tls/KR3l0061.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR3l0061_001-CHANT.yaml, hash: 'sha256:31ff8febe633c6778bf01d1333dd970e9ef0f8a0b5357800fb138e20769979d4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3l0061_001-CHANT.markers.yaml, hash: 'sha256:526ef7ffc9e485fe5b1a200f82451d5fbbcf3195325d9df26ab05a85b75be7f0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3l0061_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 1467
+  label: 默記
+  type: section
+  level: 1
+hash: sha256:3813287ff7a57f12cb20ef2f4b2052a3889565f27ea2576f2cd0373b8cc88b5e

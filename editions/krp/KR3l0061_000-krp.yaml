@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR3l0061/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書子部十二
+  hash: sha256:b91c7627c34399fce720371900e7def4c0469982b792a8bd4a0a78b88d470d59
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3l0061_WYG_000-1a, image: WYG1038/WYG1038-0325a.png}
+body:
+  text: 默記小說家𩔖一雜事之屬提要臣等謹案默記三卷宋王銍撰銍字性之汝隂人自稱汝隂老民紹興初以廷臣奏薦詔視秩史官給札奏御為樞密院編修官所著有雪溪集已别著録集部中此編多載汴都朝野雜事末一條乃考正陳思王感甄賦事所記頗有依據可信者多惟王朴引周世宗見火輪小兒及宋太祖以周世宗子賜潘羙二事似出附㑹又所紀江南野史李後主小周后事參校龍衮書無此文然銍所著述以此書為最純故李燾續通鑑長編亦多節取其説固未可因雲仙𣗳萱諸録出銍僞託而槩斥其為誣罔也乾隆四十二年五月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:15d688b8f114c42076bb3a55b32e6e86e48ca10ba029cc91721629c306a0e95f
+metadata:
+  title: 默記
+  edition:
+    short: krp
+  date: '2015-08-24 23:39:01.752877'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR3l0061/KR3l0061_000.txt
+hash: sha256:9d902aab3d2a40f25d767939527bc33adb3037ad596f8cfd918bc142a08f723c

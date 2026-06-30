@@ -1,0 +1,41 @@
+canonical_identifier: bkk:krp/KR3l0061/v1
+canonical_location: https://kanripo.org/bkk/KR3l0061/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 默記一卷
+  identifiers:
+    krp: KR3l0061
+  tags:
+    tls-dates: dat04500
+    kr-categories: KR3l
+  source:
+    repository: tls-texts
+    path: data/tls/KR3l0061.xml
+  edition:
+    short: bkk
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+- short: krp
+assets:
+  parts:
+  - {seq: 1, filename: KR3l0061_001.yaml, hash: 'sha256:4ea15123cb263adba7c00d13616a63fd43d923e9ae34e50ca42e884d3fe49456'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3l0061_001.markers.yaml, hash: 'sha256:13047ba8a50a80eca6c6b8ac4c6ae7ba7cac2e5e41ef1d1e946c6290ad85053f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3l0061_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 1467
+  label: 默記
+  type: section
+  level: 1
+hash: sha256:befd664ad8e775de6435f31c92c3423b4fbb0b71fe0ebf69a674894aaa1cb6ee
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
