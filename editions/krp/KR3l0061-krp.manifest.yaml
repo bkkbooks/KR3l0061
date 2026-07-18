@@ -22,8 +22,8 @@ assets:
   - {seq: 2, filename: KR3l0061_002-krp.yaml, hash: 'sha256:943f537644884d2b0b448c66a7115f8be4e674e73ac80f8e5291193b9faafbc4'}
   - {seq: 3, filename: KR3l0061_003-krp.yaml, hash: 'sha256:db05c233d7cc4770a543682e142822ed0e425e178a2b25f0590b064b6bc78762'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0061_000-krp.markers.yaml, hash: 'sha256:41f923b8408865faf0eece20ce1c6f508d508ea8094214d7969c947221e12a2d'}
-  - {seq: 1, role: markers, filename: assets/KR3l0061_001-krp.markers.yaml, hash: 'sha256:fce57104a1dd9e5723dea4842df482bc385d28802d16bd47c911d1146b0deb9c'}
+  - {seq: 0, role: markers, filename: assets/KR3l0061_000-krp.markers.yaml, hash: 'sha256:fe8c067ada1e9e163caf3053cb3e49239fad059061cc2aab12e0edcbef284099'}
+  - {seq: 1, role: markers, filename: assets/KR3l0061_001-krp.markers.yaml, hash: 'sha256:65013274e462182cf7f1bcb42bc7291da9361fc1f969dfee9dbde2c10ad4e252'}
   - {seq: 2, role: markers, filename: assets/KR3l0061_002-krp.markers.yaml, hash: 'sha256:db2d20927acc84371608e5e38f5b2d3988a1df4a89a731f4d5e64418c0e3509a'}
   - {seq: 3, role: markers, filename: assets/KR3l0061_003-krp.markers.yaml, hash: 'sha256:d7d55217f03a6de25aacc06b7fe7dcc63f7743a3874f93725b89ecefd160a542'}
 table_of_contents:
@@ -67,4 +67,4 @@ table_of_contents:
   label: 卷下
   type: section
   level: 1
-hash: sha256:0ef87992f05cdf912b0856c53f283057caa193849ce6acd9d0df6ce3120b37b5
+hash: sha256:009ac4766f6df137a479d4f30cc51a5b229c8e8456762f3de31d42ab7ee2f84b
